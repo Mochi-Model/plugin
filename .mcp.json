@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mochi-model": {
+      "type": "http",
+      "url": "https://mochimodel.com/mcp/account"
+    }
+  }
+}

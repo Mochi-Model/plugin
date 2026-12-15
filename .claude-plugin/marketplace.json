@@ -1,0 +1,11 @@
+{
+  "name": "mochi-model",
+  "owner": { "name": "Mochi Model LLC", "url": "https://mochimodel.com" },
+  "plugins": [
+    {
+      "name": "mochi-model",
+      "source": "./",
+      "description": "Build financial models of any business in Mochi Model: forecasts, cash runway, Scenarios and the three financial statements."
+    }
+  ]
+}

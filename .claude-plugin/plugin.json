@@ -1,0 +1,10 @@
+{
+  "name": "mochi-model",
+  "description": "Build financial models of any business in Mochi Model, the free financial planning tool: forecasts, cash runway, Scenarios and all three financial statements.",
+  "version": "1.0.0",
+  "author": { "name": "Mochi Model LLC", "url": "https://mochimodel.com" },
+  "homepage": "https://mochimodel.com",
+  "repository": "https://github.com/Mochi-Model/plugin",
+  "license": "MIT",
+  "keywords": ["finance", "financial model", "forecast", "budget", "cash flow", "startup"]
+}
